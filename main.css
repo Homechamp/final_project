@@ -1,0 +1,207 @@
+/*
+ Description: A webpage About me and my life.
+	(Developed as Final Project)
+    User Name: jfost055 
+    Author: Jordan Foster
+    Date: 12/06/2026
+    Final Project Assignment
+    */
+    * {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color:black;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: yellow;
+    color: black;
+}
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+header p {
+    max-width: 880px;
+    margin: 0 auto;
+}
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+h2 {
+    margin-bottom: 15px;
+    color: blue;
+}
+p {
+    margin-bottom: 15px;
+}
+ul {
+    margin-left: 25px;
+}
+nav {
+    background-color: yellow;
+}
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.menu li {
+    display: inline-block;
+}
+.menu a {
+    display: block;
+    padding: 14px 20px;
+    color: black;
+    text-decoration: none;
+}
+.menu a:hover {
+    background-color: green;
+}
+.menu a.current {
+    background-color: orange;
+}
+
+.home-page {
+    background-color: orange;
+}
+.home-picture {
+    display: block;
+    width:400px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.about-page {
+    background-color: orange;
+}
+.about-picture {
+    display: block;
+    width: 400px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.hobbies-page {
+    background-color: orange;
+}
+.gaming-picture,
+.Motorsport-picture {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+.karting-picture {
+     display: block;
+    width: 300px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+.confirmation-picture {
+    display: block;
+    width: 100px;
+    max-width: 25%;
+    margin: 20px auto;
+}
+video {
+    display: block;
+    width: 600px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.goals-page {
+    background-color: orange;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th,td {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: green;
+    color: black;
+}
+
+.contact-page {
+    background-color: orange;
+}
+.email-form {
+    margin: 15px 0;
+}
+.email-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+.email-form input {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 4px;
+}
+.email-form-buttons {
+    margin-top: 20px;
+}
+.button-styled {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.button-styled:hover {
+    background-color: green;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: orange;
+    color: white;
+}
+footer p {
+    margin: 0;
+}
+
+@media screen and (max-width:600px) {
+    header h1 {
+        font-size: 26px;
+    }
+    .menu li {
+        display: block;
+    }
+    .menu a {
+        padding: 10px;
+    }
+    main {
+        width: 95%;
+    }
+    section {
+        padding: 15px;
+    }
+    table {
+        font-size: 14px;
+    }
+}
